@@ -1,0 +1,1 @@
+Este proyecto consiste en un juego de checkers de damas, en el que se va a utilizar backtracking. La lógica del juego consiste en que un usuario por medio de un control remoto desarrollado en Arduino intenta derrotar a la computadora y la computadora intenta derrotarlo a él. 
